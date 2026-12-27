@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Счётчик от −10 до 10</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="panel">
+    <h1>Счётчик</h1>
+    <p class="hint">Изменяйте значение от −10 до 10.</p>
+    <output id="result" class="result zero" aria-label="Значение счётчика" aria-live="polite">0</output>
+    <div class="buttons">
+      <button id="minus" type="button" aria-label="Уменьшить значение на один">−</button>
+      <button id="plus" type="button" aria-label="Увеличить значение на один">+</button>
+    </div>
+    <p id="message" class="message" role="status"></p>
+  </main>
+</body>
+</html>

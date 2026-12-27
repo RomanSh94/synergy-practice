@@ -1,0 +1,47 @@
+:root {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #172b3a;
+    background: #e8eef2;
+    font-size: 16px;
+}
+* { box-sizing: border-box; }
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+}
+.panel {
+    width: min(100%, 440px);
+    padding: 32px;
+    background: white;
+    border-radius: 12px;
+    border-top: 5px solid #234a65;
+    box-shadow: 0 8px 26px #172b3a16;
+}
+.caption { font-size: .75rem; font-weight: 600; color: #435d70; letter-spacing: .06em; }
+h1 { margin: 10px 0; font-size: 1.8rem; letter-spacing: -.025em; }
+.intro { color: #415463; line-height: 1.5; margin-bottom: 24px; }
+form { display: grid; gap: 8px; }
+label { font-weight: 600; }
+input, button {
+    font: inherit;
+    min-height: 44px;
+    border-radius: 5px;
+    width: 100%;
+}
+input { border: 1px solid #8e9ba8; padding: 10px; }
+button {
+    border: 1px solid #18374e;
+    color: white;
+    background: #234a65;
+    margin-top: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+button:hover { background: #18374e; }
+input:focus-visible, button:focus-visible { outline: 3px solid #416d91; outline-offset: 3px; }
+.errorlist { margin: 0; padding: 4px 0 4px 22px; color: #9c2525; font-size: .9rem; }
+.greeting { margin-top: 20px; padding: 14px; background: #e4f2e8; border-left: 4px solid #34734a; overflow-wrap: anywhere; }
+.note { margin: 20px 0 0; line-height: 1.4; color: #526371; font-size: .8rem; }

@@ -1,0 +1,29 @@
+{% load static %}
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Персональное приветствие</title>
+  <link rel="stylesheet" href="{% static 'greetings/style.css' %}">
+</head>
+<body>
+  <main class="panel">
+    <span class="caption">Учебная практика / КЕЙС № 03</span>
+    <h1>Давайте знакомиться</h1>
+    <p class="intro">Введите имя, чтобы получить персональное приветствие.</p>
+    <form method="post" action="{% url 'home' %}">
+      {% csrf_token %}
+      {{ form.non_field_errors }}
+      <label for="{{ form.name.id_for_label }}">{{ form.name.label }}</label>
+      {{ form.name }}
+      {{ form.name.errors }}
+      <button type="submit">Submit</button>
+    </form>
+    {% if visitor %}
+      <div class="greeting" role="status">Здравствуйте, {{ visitor.name }}!</div>
+    {% endif %}
+    <p class="note">Имя сохраняется в локальной учебной базе. Используйте вымышленное имя.</p>
+  </main>
+</body>
+</html>
